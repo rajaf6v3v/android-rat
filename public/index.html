@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Reach</title>
+    <meta name="description" content="Consent-first outreach agent: leads, campaigns, sequenced reach and an audit log." />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236366f1'/%3E%3Cpath d='M8 20c4-8 12-8 16 0' stroke='%23fff' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='22' r='2.5' fill='%23fff'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>Agent Reach</h1>
+          <p>Consent-first outreach agent</p>
+        </div>
+      </div>
+
+      <nav class="tabs" aria-label="Sections">
+        <button class="tab" data-tab="overview">Overview</button>
+        <button class="tab" data-tab="leads">Leads</button>
+        <button class="tab" data-tab="campaigns">Campaigns</button>
+        <button class="tab" data-tab="outbox">Outbox</button>
+        <button class="tab" data-tab="settings">Settings</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="transport-pill" class="pill">transport: console</span>
+        <button id="run-agent" class="btn primary">Run agent</button>
+      </div>
+    </header>
+
+    <main id="view" class="view" aria-live="polite"></main>
+    <div id="toast" class="toast" role="status"></div>
+    <div id="modal" class="modal" hidden></div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

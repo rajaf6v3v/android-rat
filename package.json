@@ -1,0 +1,17 @@
+{
+  "name": "agent-reach",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Consent-first outreach agent: leads, campaigns, sequenced reach, suppression and an audit log.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
